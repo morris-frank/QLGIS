@@ -1,4 +1,4 @@
-<img src="brand/icon/icon-qlgis-512.png" align="left" width="128" hspace="16" alt="QLGIS icon">
+<img src="icons/icon.png" align="left" width="128" hspace="16" alt="QLGIS icon">
 
 <h3>QLGIS</h3>
 
