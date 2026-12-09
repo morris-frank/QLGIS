@@ -25,7 +25,6 @@ export const renderGeoTIFFPreview: Renderer = async ({ bootstrap, clearBanner, d
   applySelection(map, overlay, activeSelection);
   setMeta({
     description: describeGeoTIFFSelection(overlay, activeSelection),
-    eyebrow: "GEOTIFF",
     title: bootstrap.displayName
   });
   setSelectors(
@@ -37,7 +36,6 @@ export const renderGeoTIFFPreview: Renderer = async ({ bootstrap, clearBanner, d
             applySelection(map, overlay, activeSelection);
             setMeta({
               description: describeGeoTIFFSelection(overlay, activeSelection),
-              eyebrow: "GEOTIFF",
               title: bootstrap.displayName
             });
           },

@@ -68,7 +68,6 @@ export const renderGeoJSONPreview: Renderer = async ({ bootstrap, clearBanner, d
 
   setMeta({
     description: describeGeoJSONAttribute(initialAttribute),
-    eyebrow: "GEOJSON",
     title: bootstrap.displayName
   });
   setSelectors(
@@ -80,7 +79,6 @@ export const renderGeoJSONPreview: Renderer = async ({ bootstrap, clearBanner, d
             applyGeoJSONAttribute(map, nextAttribute);
             setMeta({
               description: describeGeoJSONAttribute(nextAttribute),
-              eyebrow: "GEOJSON",
               title: bootstrap.displayName
             });
           },

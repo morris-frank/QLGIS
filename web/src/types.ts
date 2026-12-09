@@ -14,7 +14,6 @@ export type BoundsTuple = [number, number, number, number];
 export type QuadCoordinates = [[number, number], [number, number], [number, number], [number, number]];
 
 export interface PreviewMeta {
-  eyebrow: string;
   title: string;
   description?: string;
 }

@@ -51,7 +51,6 @@ export const renderPMTilesPreview: Renderer = async ({ bootstrap, clearBanner, d
 
     setMeta({
       description: `Showing ${layerIds.length} vector layer${layerIds.length === 1 ? "" : "s"} from the PMTiles archive.`,
-      eyebrow: "PMTILES",
       title: bootstrap.displayName
     });
   } else if (RASTER_TILE_TYPES.has(header.tileType)) {
@@ -74,7 +73,6 @@ export const renderPMTilesPreview: Renderer = async ({ bootstrap, clearBanner, d
 
     setMeta({
       description: "Showing raster tiles from the PMTiles archive.",
-      eyebrow: "PMTILES",
       title: bootstrap.displayName
     });
   } else {
