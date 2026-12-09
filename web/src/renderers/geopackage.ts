@@ -57,7 +57,6 @@ export const renderGeoPackagePreview: Renderer = async ({ bootstrap, clearBanner
     ];
     setMeta({
       description: "Showing GeoPackage metadata because no feature tables are available for direct vector preview.",
-      eyebrow: "GEOPACKAGE",
       title: bootstrap.displayName
     });
 
@@ -144,7 +143,6 @@ export const renderGeoPackagePreview: Renderer = async ({ bootstrap, clearBanner
     applyGeoPackageAttribute(map, activeAttribute);
     setMeta({
       description: activeAttribute ? `Coloring ${activeTable} by ${activeAttribute.key}.` : `Showing ${activeTable} from the GeoPackage.`,
-      eyebrow: "GEOPACKAGE",
       title: bootstrap.displayName
     });
     setSelectors([
@@ -163,7 +161,6 @@ export const renderGeoPackagePreview: Renderer = async ({ bootstrap, clearBanner
           applyGeoPackageAttribute(map, activeAttribute);
           setMeta({
             description: activeAttribute ? `Coloring ${activeTable} by ${activeAttribute.key}.` : `Showing ${activeTable} from the GeoPackage.`,
-            eyebrow: "GEOPACKAGE",
             title: bootstrap.displayName
           });
         },

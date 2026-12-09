@@ -15,9 +15,7 @@ body,
 
 body {
   overflow: hidden;
-  background:
-    radial-gradient(circle at top left, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 36%),
-    linear-gradient(160deg, #dbe5ee 0%, #f6f1e6 100%);
+  background: #dbe5ee;
 }
 
 #app {
@@ -66,14 +64,6 @@ body {
   display: flex;
   flex-direction: column;
   gap: 3px;
-}
-
-.hud__eyebrow {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: rgba(20, 48, 75, 0.6);
 }
 
 .hud__title {

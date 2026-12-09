@@ -15,7 +15,6 @@ const renderers: Record<PreviewBootstrap["kind"], Renderer> = {
 };
 
 const mapElement = document.querySelector<HTMLDivElement>("#map");
-const metaEyebrowElement = document.querySelector<HTMLDivElement>("#meta-eyebrow");
 const metaTitleElement = document.querySelector<HTMLDivElement>("#meta-title");
 const metaDescriptionElement = document.querySelector<HTMLDivElement>("#meta-description");
 const selectorsElement = document.querySelector<HTMLDivElement>("#selectors");
@@ -72,7 +71,6 @@ async function renderPreview(bootstrap: PreviewBootstrap): Promise<void> {
 
     setMeta({
       description: defaultDescription(bootstrap.kind),
-      eyebrow: bootstrap.kind.toUpperCase(),
       title: bootstrap.displayName
     });
     setSelectors([]);
@@ -163,10 +161,6 @@ function dismissSupplementalInfo(): void {
 }
 
 function setMeta(meta: PreviewMeta): void {
-  if (metaEyebrowElement) {
-    metaEyebrowElement.textContent = meta.eyebrow;
-  }
-
   if (metaTitleElement) {
     metaTitleElement.textContent = meta.title;
   }
